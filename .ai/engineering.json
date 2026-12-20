@@ -7,7 +7,7 @@
   "requiredChecks": [
     "test"
   ],
-  "adoptionPullRequest": null,
+  "adoptionPullRequest": 32,
   "library": {
     "repository": "up160/ai-engineering-system",
     "revision": "8d6093c6ff9fcd95d95d09dace65037ba5c8acb9",
