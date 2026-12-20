@@ -8,3 +8,4 @@
 # Local Python env
 .venv/
 __pycache__/
+.ai/engineering-library/

@@ -55,3 +55,9 @@ Lint and unit tests (`pip install -r requirements-dev.txt`, then `ruff check .` 
 - Frontend: everything stays in the single `index.html` — no build step, no frameworks, no external JS. It must work served as plain static files from GitHub Pages.
 - Site copy/UI text is Spanish; code comments and commit messages are English.
 - When adding a feed, update the README "Feeds Included" table too.
+
+<!-- ai-engineering-system:standalone:start -->
+@AGENTS.md
+
+Use the project-native shared skills; both tools resolve the same pinned canonical procedures.
+<!-- ai-engineering-system:standalone:end -->
